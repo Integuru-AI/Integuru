@@ -67,7 +67,7 @@ class TestMiniMaxIntegration(unittest.TestCase):
         self.assertIn("city", args)
 
     def test_alternate_model(self):
-        """Test that the highspeed alternate model works."""
+        """Test that the code-generation alternate model works."""
         instance = LLMSingleton.switch_to_alternate_model()
         response = instance.invoke("Reply with just the word 'ok'.")
         self.assertIsNotNone(response.content)

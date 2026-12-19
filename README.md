@@ -2,7 +2,7 @@
 
 > **Looking for Integuru? This repo is not the current product.** It is the original 2024 research prototype, kept for reference. It is not maintained, and it is not what Integuru runs today.
 >
-> **Use the Integuru CLI instead:**
+> **Use the new Integuru CLI instead:**
 >
 > ```
 > npm install -g integuru

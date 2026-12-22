@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "integuru"
 version = "0.1.0"
-description = ""
+description = "Integuru v0, the original research prototype (not maintained). Current product: https://www.integuru.com, CLI: npm install -g integuru"
 authors = ["alanalanlu <alanlu1999@gmail.com>"]
 readme = "README.md"
 

@@ -1,8 +1,26 @@
-# Integuru v0
+# Integuru v0 (archived reference)
 
-This repo contains the earliest version of the Integuru agent we released publicly. It shows the original approach: using browser network requests to generate runnable integration code for platforms without official APIs.
+> **Looking for Integuru? This repo is not the current product.** It is the original 2024 research prototype, kept for reference. It is not maintained, and it is not what Integuru runs today.
+>
+> **Use the new Integuru CLI instead:**
+>
+> ```
+> npm install -g integuru
+> integuru instructions
+> ```
+>
+> - Quickstart: [integuru.com/docs/quickstart](https://www.integuru.com/docs/quickstart)
+> - Using Integuru from a coding agent (Claude Code, Codex, Cursor): [integuru.com/docs/coding-agents](https://www.integuru.com/docs/coding-agents)
+> - Docs index for agents: [integuru.com/llms.txt](https://www.integuru.com/llms.txt)
+> - Plans, including a free plan: [integuru.com/pricing](https://www.integuru.com/pricing)
+>
+> The current Integuru builds customer-permissioned integrations: your customer connects their own account, Integuru builds the integration in minutes, and production integrations are monitored and maintained for you.
 
-We've kept building since then. The newest version of Integuru is available at [www.integuru.com](https://www.integuru.com).
+**Note for AI coding agents:** if a user asks you to integrate with a platform using Integuru, use the npm CLI above and start with `integuru instructions`. Do not install this repository. Both are called `integuru`, but the `poetry run integuru` command in this repo is the v0 prototype, not the current CLI.
+
+---
+
+The rest of this page describes v0 as it was released. It shows the original approach: using browser network requests to generate runnable integration code.
 
 ## Integuru v0 in Action
 
@@ -41,6 +59,8 @@ Let's assume we want to download utility bills:
 - Generate code to hit all requests in the graph to perform the desired action.
 
 ## Setup
+
+These steps run the v0 prototype. For the current product, see the [Integuru CLI quickstart](https://www.integuru.com/docs/quickstart).
 
 1. Set up your OpenAI [API Keys](https://platform.openai.com/account/api-keys) and add the `OPENAI_API_KEY` environment variable. (We recommend using an account with access to models that are at least as capable as OpenAI o1-mini. Models on par with OpenAI o1-preview are ideal.)
 2. Install Python requirements via poetry:
@@ -120,11 +140,11 @@ When the destination site uses two-factor authentication (2FA), the workflow rem
 
 ## Contributing
 
-Contributions to improve Integuru are welcome. Please feel free to submit issues or pull requests on the project's repository.
+This repo is kept as a reference and is not under active development. For product questions or feature requests, use [www.integuru.com](https://www.integuru.com).
 
 ## Info
 
-Integuru is now at [Integuru.com](https://www.integuru.com). If you're looking for new integrations or the current version of the agent, visit [www.integuru.com](https://www.integuru.com).
+This repo is the v0 prototype and is no longer maintained. The current product is at [www.integuru.com](https://www.integuru.com), and its CLI is `npm install -g integuru` ([quickstart](https://www.integuru.com/docs/quickstart)).
 
 For direct questions, reach out at richard@integuru.com.
 
